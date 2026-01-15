@@ -1,0 +1,97 @@
+<html>
+<head>
+<title>Guia Virtual Sobre el Uso de Word</title>
+</head>
+<body bgcolor="FCFCC7">
+    <style>
+    .contenedor {
+      text-align: center;
+      margin-top: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    .bola {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top, #b6f7c1, #c3c4a6);
+      margin: 0 auto;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .bola:hover {
+      transform: scale(1.05);
+    }
+
+    .mensaje {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #2f6b3f;
+      min-height: 20px;
+    }
+  </style>
+  <div class="contenedor">
+  <div class="bola" onclick="mostrarMensaje()"></div>
+  <div class="mensaje" id="mensaje">Haz clic en la bola</div>
+</div>
+    <script type="text/javascript">
+  {
+    let mensaje = "Estas ingresando a la ventana sobre ¿Comò ayuda esto a la institucion?";
+    alert(mensaje);
+  }
+  let mensajes = [
+    "Hola, gracias por hacer click, bienvenido, dame otra vez click :)",
+    "Tanto yo como esta pagina fuimos hechas por el estudiante Briones Macas Justin",
+    "Las Normas APA son fundamentales",
+    "Pongame 10 lcdo",
+    "Porfa"
+  ];
+
+  let indice = 0;
+
+  function mostrarMensaje() {
+    document.getElementById("mensaje").textContent = mensajes[indice];
+    indice++;
+    if (indice >= mensajes.length) {
+      indice = 0;
+    }
+  }
+</script>
+<table border="5px"Align="center">
+<tr>
+<th><a href="index.html">Word</a></th>
+<th><a href="APA.html">Normas APA</a></th>
+<th><a href="wapa.html">Relacion entre Word y las Normas APA</a></th>
+<th><a href="mv.html">Mision y Vision</a></th>
+<th><a href="ds.html"><del>¿Comò ayuda esto a la institucion?</del></a></th>
+<th><a href="Juego.html">Juego Interactivo</a></th>
+</tr>
+</table><br><br><br>
+<center><img src="proyectoi.avif"width="1200px"height="300px"><br><br><br></center>
+<p  style="font-size:30px;font-family:times-new-roman;text-align: left;"><strong>¿Cómo beneficia esta guía a la institución y a los estudiantes?</strong></p>
+<p  style="font-size:20px;font-family:times-new-roman;text-align: center;">La implementación de una guía virtual sobre el uso de Microsoft Word y las normas APA representa un aporte<br>
+    significativo tanto para la institución educativa como para los estudiantes. Esta herramienta contribuye al<br>
+    fortalecimiento del proceso de enseñanza–aprendizaje, promoviendo el desarrollo de competencias académicas y<br>
+    digitales fundamentales en la educación actual.<br><br>
+    Para la institución, esta guía ayuda a unificar criterios en la presentación de trabajos académicos, lo que eleva el<br>
+    nivel de calidad y profesionalismo de los documentos elaborados por los estudiantes. Al fomentar el uso correcto<br>
+    de las normas APA, la institución refuerza valores como la ética académica, el respeto a la propiedad intelectual y<br>
+    la investigación responsable. Además, contar con un recurso virtual accesible mejora la imagen institucional,<br>
+    demostrando compromiso con la innovación educativa y el uso adecuado de herramientas tecnológicas.<br><br>
+    En el caso de los estudiantes, la guía virtual facilita la comprensión y aplicación tanto de Microsoft Word como de<br>
+    las normas APA, reduciendo errores frecuentes en la elaboración de trabajos escritos. Los estudiantes aprenden a<br>
+    estructurar correctamente sus documentos, a citar fuentes de manera adecuada y a presentar sus ideas de forma<br>
+    clara y ordenada. Esto no solo mejora sus calificaciones, sino que también fortalece habilidades esenciales como la<br>
+    redacción académica, la organización de la información y el pensamiento crítico.<br><br>
+    Asimismo, el uso de esta guía promueve la autonomía del estudiante, ya que le permite consultar la información<br>
+    cuando lo necesite, reforzando su aprendizaje de manera independiente. A largo plazo, estos conocimientos<br>
+    resultan útiles no solo en el ámbito escolar, sino también en la educación superior y en el entorno profesional,<br>
+    donde el manejo de Word y el respeto a las normas APA son ampliamente requeridos.<br><br>
+    En conclusión, esta guía virtual beneficia a la institución al elevar sus estándares académicos y a los estudiantes al<br>
+    brindarles herramientas prácticas y formativas. Su aplicación contribuye a la mejora continua del proceso<br>
+    educativo, fomentando una cultura de orden, responsabilidad y calidad en la producción de trabajos académicos.<br><br></p>
+<center><img src="ds.png"width="500px"height="500px"></center>
+</body>
+</html>

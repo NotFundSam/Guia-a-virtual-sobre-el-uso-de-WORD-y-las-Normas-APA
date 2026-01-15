@@ -1,0 +1,85 @@
+<html>
+<head>
+<title>Guia Virtual Sobre el Uso de Word</title>
+</head>
+<body bgcolor="FCFCC7">
+    <style>
+    .contenedor {
+      text-align: center;
+      margin-top: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    .bola {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top, #b6f7c1, #c3c4a6);
+      margin: 0 auto;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .bola:hover {
+      transform: scale(1.05);
+    }
+
+    .mensaje {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #2f6b3f;
+      min-height: 20px;
+    }
+  </style>
+  <div class="contenedor">
+  <div class="bola" onclick="mostrarMensaje()"></div>
+  <div class="mensaje" id="mensaje">Haz clic en la bola</div>
+</div>
+        <script type="text/javascript">
+  {
+    let mensaje = "Estas ingresando a la ventana Principal";
+    alert(mensaje);
+  }
+  let mensajes = [
+    "Hola, gracias por hacer click, bienvenido, dame otra vez click :)",
+    "Tanto yo como esta pagina fuimos hechas por el estudiante Briones Macas Justin",
+    "¿Te gusta Usar Word",
+    "Pongame 10 lcdo",
+    "Porfa"
+  ];
+
+  let indice = 0;
+
+  function mostrarMensaje() {
+    document.getElementById("mensaje").textContent = mensajes[indice];
+    indice++;
+    if (indice >= mensajes.length) {
+      indice = 0;
+    }
+  }
+</script>
+<table border="5px"Align="center">
+<tr>
+<th><a href="index.html"><del>Word</del></a></th>
+<th><a href="APA.html">Normas APA</a></th>
+<th><a href="wapa.html">Relacion entre Word y las Normas APA</a></th>
+<th><a href="mv.html">Mision y Vision</a></th>
+<th><a href="ds.html">¿Comò ayuda esto a la institucion?</a></th>
+<th><a href="Juego.html">Juego Interactivo</a></th>
+</tr>
+</table><br><br><br>
+<center><img src="proyectoi.avif"width="1200px"height="300px"></center><br><br><br>
+<center><iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/qenDS0rYyK8"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowfullscreen>
+</iframe><br><br>
+<p  style="font-size:20px;font-family:times-new-roman;text-Align:center">Microsoft Word es un programa de procesamiento de texto desarrollado por Microsoft que permite crear, editar, dar formato y guardar documentos digitales. Se utiliza para redactar cartas, informes, trabajos escolares y profesionales, incorporando herramientas como corrección ortográfica, estilos de texto, tablas, imágenes y opciones de diseño para presentar información de manera clara y ordenada.</center>
+<img src="word1.avif"width="450px"height="250px"></center>
+</body>
+</html>

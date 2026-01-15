@@ -1,0 +1,78 @@
+<html>
+<head>
+<title>Guia Virtual Sobre el Uso de Word</title>
+</head>
+<body bgcolor="FCFCC7">
+    <style>
+    .contenedor {
+      text-align: center;
+      margin-top: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    .bola {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top, #b6f7c1, #c3c4a6);
+      margin: 0 auto;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .bola:hover {
+      transform: scale(1.05);
+    }
+
+    .mensaje {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #2f6b3f;
+      min-height: 20px;
+    }
+  </style>
+  <div class="contenedor">
+  <div class="bola" onclick="mostrarMensaje()"></div>
+  <div class="mensaje" id="mensaje">Haz clic en la bola</div>
+</div>
+    <script type="text/javascript">
+  {
+    let mensaje = "Estas ingresando a la ventana sobre las Normas APA";
+    alert(mensaje);
+  }
+  let mensajes = [
+    "Hola, gracias por hacer click, bienvenido, dame otra vez click :)",
+    "Tanto yo como esta pagina fuimos hechas por el estudiante Briones Macas Justin",
+    "¿Te parecen interesantes las Normas APA?",
+    "Pongame 10 lcdo",
+    "Porfa"
+  ];
+
+  let indice = 0;
+
+  function mostrarMensaje() {
+    document.getElementById("mensaje").textContent = mensajes[indice];
+    indice++;
+    if (indice >= mensajes.length) {
+      indice = 0;
+    }
+  }
+</script>
+<table border="5px"Align="center">
+<tr>
+<th><a href="index.html">Word</a></th>
+<th><a href="APA.html"><del>Normas APA</del></a></th>
+<th><a href="wapa.html">Relacion entre Word y las Normas APA</a></th>
+<th><a href="mv.html">Mision y Vision</a></th>
+<th><a href="ds.html">¿Comò ayuda esto a la institucion?</a></th>
+<th><a href="Juego.html">Juego Interactivo</a></th>
+</tr>
+</table><br><br><br>
+<center><img src="proyectoi.avif"width="1200px"height="300px"></center><br><br><br>
+<center><iframe width="560" height="315" src="https://www.youtube.com/embed/UkEkyHV0Evk?si=DnKn4xHUi4kndT2H" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></center>
+<br><br><br><br>
+<p  style="font-size:20px;font-family:times-new-roman;text-Align:left">Son un conjunto de lineamientos creados por la American Psychological Association que regulan la forma correcta de presentar trabajos académicos y científicos.<br> Estas normas establecen criterios para el formato del documento, la redacción del texto, el uso de citas y la elaboración de referencias bibliográficas,<br> con el fin de garantizar claridad, coherencia y uniformidad en los escritos. <br>Su correcto uso permite reconocer las fuentes de información utilizadas, evitar el plagio y dar mayor credibilidad y rigor académico a los contenidos publicados,<br> siendo ampliamente empleadas en el ámbito educativo y de investigación.</p>
+<img src="apaa.png"width="450px"height="250px"Align="right">
+</body>
+</html>

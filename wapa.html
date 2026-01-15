@@ -1,0 +1,87 @@
+<html>
+<head>
+<title>Guia Virtual Sobre el Uso de Word</title>
+</head>
+<body bgcolor="FCFCC7">
+    <style>
+    .contenedor {
+      text-align: center;
+      margin-top: 50px;
+      font-family: Arial, sans-serif;
+    }
+
+    .bola {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      background: radial-gradient(circle at top, #b6f7c1, #c3c4a6);
+      margin: 0 auto;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.2s;
+    }
+
+    .bola:hover {
+      transform: scale(1.05);
+    }
+
+    .mensaje {
+      margin-top: 15px;
+      font-size: 16px;
+      color: #2f6b3f;
+      min-height: 20px;
+    }
+  </style>
+  <div class="contenedor">
+  <div class="bola" onclick="mostrarMensaje()"></div>
+  <div class="mensaje" id="mensaje">Haz clic en la bola</div>
+</div>
+    <script type="text/javascript">
+  {
+    let mensaje = "Estas ingresando a la ventana sobre la Relacion entre WORD y las Normas APA";
+    alert(mensaje);
+  }
+  let mensajes = [
+    "Hola, gracias por hacer click, bienvenido, dame otra vez click :)",
+    "Tanto yo como esta pagina fuimos hechas por el estudiante Briones Macas Justin",
+    "¿Què tan relacionado crees estan estos dos temas?",
+    "Pongame 10 lcdo",
+    "Porfa"
+  ];
+
+  let indice = 0;
+
+  function mostrarMensaje() {
+    document.getElementById("mensaje").textContent = mensajes[indice];
+    indice++;
+    if (indice >= mensajes.length) {
+      indice = 0;
+    }
+  }
+</script>
+<table border="5px"Align="center">
+<tr>
+<th><a href="index.html">Word</a></th>
+<th><a href="APA.html">Normas APA</a></th>
+<th><a href="wapa.html"><del>Relacion entre Word y las Normas APA</del></a></th>
+<th><a href="mv.html">Mision y Vision</a></th>
+<th><a href="ds.html">¿Comò ayuda esto a la institucion?</a></th>
+<th><a href="Juego.html">Juego Interactivo</a></th>
+</tr>
+</table><br><br><br>
+<center><img src="proyectoi.avif"width="1200px"height="300px"><br><br><br>
+    <p  style="font-size:20px;font-family:times-new-roman;">Microsoft Word es una herramienta fundamental para aplicar correctamente las normas APA en la elaboración de<br>
+        trabajos académicos. A través de sus opciones de formato, Word permite configurar márgenes, tipo y tamaño de<br>
+        letra, interlineado y alineación del texto, aspectos esenciales exigidos por las normas APA. Asimismo, el uso de<br>
+        estilos facilita la organización de títulos y subtítulos según los niveles establecidos por estas normas.<br><br><br>
+        Además, Word ofrece funciones para insertar citas dentro del texto y organizar la lista de referencias de forma<br>
+        clara y ordenada. Herramientas como los encabezados, la numeración automática de páginas, las tablas y la<br>
+        inserción de gráficos ayudan a presentar la información de manera profesional y coherente con los lineamientos<br>
+        APA. Gracias a estas características, Microsoft Word se convierte en un apoyo clave para estudiantes y docentes,<br>
+        ya que simplifica el cumplimiento de las normas APA y mejora la calidad y presentación de los trabajos<br>académicos.<br><br><br><br>
+         <img src="xd.png"width="480px"height="300px"Align="left">
+          <br><br><img src="skeleton.gif"width="200px"height="200px">
+        <img src="api.webp"width="480px"height="300px"Align="right">
+</center>
+</body>
+</html>
